@@ -1,0 +1,8 @@
+{
+  "name": "playwright",
+  "version": "0.1.0",
+  "description": "Progressive disclosure skills for Playwright - browser E2E testing, fixtures, config, and multi-service webServer orchestration for dApp testing",
+  "author": { "name": "cyotee" },
+  "keywords": ["playwright", "synpress", "metamask", "defi", "e2e", "testing", "web3"],
+  "license": "MIT"
+}

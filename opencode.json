@@ -1,0 +1,6 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "name": "playwright",
+  "description": "Progressive disclosure skills for Playwright - browser E2E testing, fixtures, config, and multi-service webServer orchestration for dApp testing",
+  "version": "0.1.0"
+}
